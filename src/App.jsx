@@ -3,7 +3,7 @@ import Home from "./page/Home";
 import { ThemeProvider } from "./context/ThemeContext";
 import Gallery from "./page/Gallery";
 import Modelpage from "./page/Modelpage";
-import Footer from "./components/footer";
+
 import About from "./page/About";
 import Newspage from "./page/Newspage";
 import SplashCursor from "./components/SplashCursor";
